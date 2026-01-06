@@ -24,3 +24,5 @@ public class StudentsController : ControllerBase // Inherits from ControllerBase
         return Ok($"Hello {request.Name}!"); // Return 200 OK with greeting message
     }
 }
+
+
